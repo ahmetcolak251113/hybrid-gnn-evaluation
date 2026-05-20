@@ -1,0 +1,128 @@
+[
+  {
+    "encoder": "GCN",
+    "feature_set": "GNN",
+    "classifier": "LogReg",
+    "accuracy": 0.712,
+    "f1_macro": 0.6902476405581995
+  },
+  {
+    "encoder": "GCN",
+    "feature_set": "GNN",
+    "classifier": "SVM-RBF",
+    "accuracy": 0.709,
+    "f1_macro": 0.693771566216374
+  },
+  {
+    "encoder": "GCN",
+    "feature_set": "GNN",
+    "classifier": "GDA",
+    "accuracy": 0.7035,
+    "f1_macro": 0.6697923171864746
+  },
+  {
+    "encoder": "GCN",
+    "feature_set": "Algebraic",
+    "classifier": "LogReg",
+    "accuracy": 0.6615,
+    "f1_macro": 0.5987338482224117
+  },
+  {
+    "encoder": "GCN",
+    "feature_set": "Algebraic",
+    "classifier": "SVM-RBF",
+    "accuracy": 0.6755,
+    "f1_macro": 0.6343413735974752
+  },
+  {
+    "encoder": "GCN",
+    "feature_set": "Algebraic",
+    "classifier": "GDA",
+    "accuracy": 0.6495,
+    "f1_macro": 0.5833322188510371
+  },
+  {
+    "encoder": "GCN",
+    "feature_set": "Hybrid",
+    "classifier": "LogReg",
+    "accuracy": 0.7305,
+    "f1_macro": 0.7088827226756864
+  },
+  {
+    "encoder": "GCN",
+    "feature_set": "Hybrid",
+    "classifier": "SVM-RBF",
+    "accuracy": 0.735,
+    "f1_macro": 0.715308149384797
+  },
+  {
+    "encoder": "GCN",
+    "feature_set": "Hybrid",
+    "classifier": "GDA",
+    "accuracy": 0.6925,
+    "f1_macro": 0.6521728310784424
+  },
+  {
+    "encoder": "GIN",
+    "feature_set": "GNN",
+    "classifier": "LogReg",
+    "accuracy": 0.7845,
+    "f1_macro": 0.7704378857382539
+  },
+  {
+    "encoder": "GIN",
+    "feature_set": "GNN",
+    "classifier": "SVM-RBF",
+    "accuracy": 0.7835,
+    "f1_macro": 0.7700912015814327
+  },
+  {
+    "encoder": "GIN",
+    "feature_set": "GNN",
+    "classifier": "GDA",
+    "accuracy": 0.77,
+    "f1_macro": 0.7487214839853646
+  },
+  {
+    "encoder": "GIN",
+    "feature_set": "Algebraic",
+    "classifier": "LogReg",
+    "accuracy": 0.6615,
+    "f1_macro": 0.5987338482224117
+  },
+  {
+    "encoder": "GIN",
+    "feature_set": "Algebraic",
+    "classifier": "SVM-RBF",
+    "accuracy": 0.6755,
+    "f1_macro": 0.6343413735974752
+  },
+  {
+    "encoder": "GIN",
+    "feature_set": "Algebraic",
+    "classifier": "GDA",
+    "accuracy": 0.6495,
+    "f1_macro": 0.5833322188510371
+  },
+  {
+    "encoder": "GIN",
+    "feature_set": "Hybrid",
+    "classifier": "LogReg",
+    "accuracy": 0.796,
+    "f1_macro": 0.7827455215225705
+  },
+  {
+    "encoder": "GIN",
+    "feature_set": "Hybrid",
+    "classifier": "SVM-RBF",
+    "accuracy": 0.7965,
+    "f1_macro": 0.7843351548269581
+  },
+  {
+    "encoder": "GIN",
+    "feature_set": "Hybrid",
+    "classifier": "GDA",
+    "accuracy": 0.768,
+    "f1_macro": 0.7473328367116676
+  }
+]
